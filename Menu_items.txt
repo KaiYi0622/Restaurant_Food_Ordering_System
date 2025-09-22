@@ -1,0 +1,30 @@
+1 15 Fried Mozzarella
+2 11 Basket Onion Rings
+3 16 Avo Quinoa Salad
+4 14 Soup with Garlic Bread
+5 14 Signature Burger
+6 16 BBQ Beef Burger
+7 17 Creamy Mushroom Burger
+8 17 Grilled Chicken Burger
+9 16 Pepperoni
+10 20 Smoked Duck Peach
+11 20 Curried Chicken
+12 20 Margherita
+13 20 Spicy Chicken & Mushroom
+14 18 Seafood
+15 16 Penne Basil Pesto
+16 17 Fettuccine Creamy Pesto
+17 18 Spaghetti Seafood Aglio
+18 16 Spaghetti Bolognese
+19 16 Mac & Cheese
+20 12 Scrambled Cheesy Sandwich
+21 13 Loaded Supreme Nachos
+22 18 Truffle Fries
+23 14 Sweet Potato Fries
+24 15 Creme Brulee
+25 12 Oreo Mousse
+26 15 Cocoa Fudgy Brownie
+27 16 Banana Berry Shake
+28 16 Mango Tango Shake
+29 5 Coke
+30 5 Sprite
